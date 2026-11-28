@@ -38,6 +38,4 @@ The CSVs were recovered from saved notebook outputs and the exported ranking tab
 3. Run the model and correctness-check cells. They check the token offsets, masking at block boundaries, and gradient flow through the weighted loss.
 4. To reproduce the experiments, run the training and evaluation cells in order. The final experiment cell pairs NTP and MTP runs and exports the comparison. To inspect existing results, open the CSV links above.
 
-## Proposed Phase 2 improvement
 
-Gradually decrease the second-head loss weight from 0.5 to 0 over training while keeping the main-head weight at 1. Compare this schedule with Standard MTP and a fixed weight of 0.25 to test whether the timing of the auxiliary supervision affects next-token accuracy.
