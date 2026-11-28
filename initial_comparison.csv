@@ -1,0 +1,3 @@
+model,validation_loss,validation_perplexity,validation_top1_accuracy,test_loss,test_perplexity,test_top1_accuracy,training_seconds,peak_gpu_memory_gb
+Base NTP,3.417801,30.502265,0.390969,3.426034,30.754438,0.387992,165.406892,3.031790
+Standard MTP,3.517115,33.687092,0.383194,3.530154,34.129231,0.377682,197.666958,3.912548
