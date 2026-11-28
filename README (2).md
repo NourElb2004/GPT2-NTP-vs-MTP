@@ -2,8 +2,7 @@
 
 This Phase 1 course project compares two ways to fine-tune GPT-2 on WikiText-2. The research question is whether training a second prediction head helps the model predict the next token under the same training budget.
 
-[Open the Phase 1 notebook in Colab](https://colab.research.google.com/drive/1bxNncLRiNUUSLNCgb69at0XHKMatMFnd?usp=sharing) · [Read the draft paper](paper/MTP_Phase1.pdf)
-
+[Open the Phase 1 notebook in Colab](https://colab.research.google.com/drive/1bxNncLRiNUUSLNCgb69at0XHKMatMFnd?usp=sharing) 
 ## Models
 
 - **Base NTP** uses GPT-2’s pretrained language-model head to predict the next token. Its training loss is L₁.
