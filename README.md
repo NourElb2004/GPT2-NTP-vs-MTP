@@ -58,9 +58,9 @@ The notebooks write generated artifacts under `/kaggle/working/phase1_outputs` a
 ## Project files
 
 - `Phase 1.ipynb` — Phase 1 implementation and experiments.
-- `Phase1_Paper.tex` and `Phase 1/Phase1_Paper.pdf` — Phase 1 paper source and compiled paper.
+- `Phase1_Paper.pdf` — Phase 1 paper pdf.
 - `Phase 2.ipynb` — Phase 2 implementation and experiments.
-- `Phase2_Paper.tex` and `Phase 2/Phase2_Paper.pdf` — Phase 2 paper source and compiled paper.
+- `Phase2_Paper.pdf` — Phase 2 paper pdf.
 
 ## Code and data provenance
 
