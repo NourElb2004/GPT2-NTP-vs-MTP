@@ -1,0 +1,29 @@
+{
+  "model": "openai-community/gpt2",
+  "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "checkpoint": {
+    "type": "fine-tuned Base NTP seed 417",
+    "path": "/kaggle/input/notebooks/nourelbaraway/notebookeddb2e112f/phase1_outputs/ntp_seed417/best.pt",
+    "sha256": "6a4d2b1d1ce8eff97615f956746cfe35b4181010a4bc85babc6fabf4da5f3cea",
+    "step": 600
+  },
+  "hardware": "Tesla T4",
+  "device": "cuda",
+  "dtype": "torch.float32",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "python": "3.13.16",
+  "cuda": "13.0",
+  "attention_backend": "sdpa",
+  "context_limit": 128,
+  "prompt_lengths": [
+    16,
+    48,
+    96
+  ],
+  "new_tokens": 32,
+  "warmup_rounds_per_method_per_length": 2,
+  "repeats_per_prompt_per_method": 5,
+  "timing_scope": "GPU-ready or CPU-ready input IDs through generated IDs; excludes tokenization, loading, and display",
+  "stop_rule": "fixed number of generated tokens"
+}
